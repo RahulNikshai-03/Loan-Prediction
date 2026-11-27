@@ -1,6 +1,7 @@
 # Loan-Prediction-Dataset
 
-From the challange hosted at: https://datahack.analyticsvidhya.com/contest/practice-problem-loan-prediction-iii/
+UI Link- Local URL: http://localhost:8501
+
 ## Problem Statement:
 
 Dream Housing Finance company deals in all home loans. They have presence across all urban, semi urban and rural areas. Customer first apply for home loan after that company validates the customer eligibility for loan.
